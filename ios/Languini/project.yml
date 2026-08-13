@@ -1,0 +1,67 @@
+name: Languini
+options:
+  bundleIdPrefix: com.languini
+  deploymentTarget:
+    iOS: "17.0"
+  createIntermediateGroups: true
+  developmentLanguage: en
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    TARGETED_DEVICE_FAMILY: "1"
+configs:
+  Debug: debug
+  Release: release
+configFiles:
+  Debug: Secrets.xcconfig
+  Release: Secrets.xcconfig
+targets:
+  Languini:
+    type: application
+    platform: iOS
+    sources:
+      - path: Languini
+        excludes:
+          - "**/*.md"
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.languini.app
+        PRODUCT_NAME: Languini
+        INFOPLIST_FILE: Languini/Info.plist
+        GENERATE_INFOPLIST_FILE: false
+        CURRENT_PROJECT_VERSION: 1
+        MARKETING_VERSION: "1.0"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        SUPABASE_URL: "$(SUPABASE_URL)"
+        SUPABASE_ANON_KEY: "$(SUPABASE_ANON_KEY)"
+        CODE_SIGN_STYLE: Automatic
+        SWIFT_EMIT_LOC_STRINGS: YES
+    info:
+      path: Languini/Info.plist
+      properties:
+        UILaunchScreen:
+          UIColorName: LaunchBackground
+  LanguiniTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - path: LanguiniTests
+    dependencies:
+      - target: Languini
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.languini.tests
+        GENERATE_INFOPLIST_FILE: true
+        TEST_HOST: "$(BUILT_PRODUCTS_DIR)/Languini.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Languini"
+        BUNDLE_LOADER: "$(TEST_HOST)"
+schemes:
+  Languini:
+    build:
+      targets:
+        Languini: all
+        LanguiniTests: [test]
+    test:
+      targets:
+        - LanguiniTests
+    run:
+      config: Debug

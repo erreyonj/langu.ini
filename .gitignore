@@ -1,0 +1,16 @@
+# Xcode
+DerivedData/
+build/
+*.xcuserstate
+xcuserdata/
+.swiftpm/
+
+# Secrets — keep Secrets.xcconfig placeholders committed; ignore local overrides
+ios/Languini/Secrets.local.xcconfig
+.env
+.env.*
+
+# OS
+.DS_Store
+.idea/
+.vscode/

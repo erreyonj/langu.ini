@@ -1,0 +1,44 @@
+[
+  {
+    "id": "44444444-4444-4444-4444-444444444401",
+    "prompt_text": "Cold drink from the tap — in Spanish",
+    "answer_tokens": ["agua"],
+    "taboo_tokens": ["water", "H2O"],
+    "difficulty": 0
+  },
+  {
+    "id": "44444444-4444-4444-4444-444444444402",
+    "prompt_text": "Where you live — Spanish noun",
+    "answer_tokens": ["casa"],
+    "taboo_tokens": ["house", "home"],
+    "difficulty": 0
+  },
+  {
+    "id": "44444444-4444-4444-4444-444444444403",
+    "prompt_text": "Morning hot drink — Spanish",
+    "answer_tokens": ["café", "cafe"],
+    "taboo_tokens": ["coffee"],
+    "difficulty": 1
+  },
+  {
+    "id": "44444444-4444-4444-4444-444444444404",
+    "prompt_text": "Say you want water politely",
+    "answer_tokens": ["quiero", "agua", "por favor"],
+    "taboo_tokens": ["want", "water", "please"],
+    "difficulty": 1
+  },
+  {
+    "id": "44444444-4444-4444-4444-444444444405",
+    "prompt_text": "A person you like hanging out with",
+    "answer_tokens": ["amigo", "amiga"],
+    "taboo_tokens": ["friend", "buddy"],
+    "difficulty": 1
+  },
+  {
+    "id": "44444444-4444-4444-4444-444444444406",
+    "prompt_text": "Sandy place by the ocean",
+    "answer_tokens": ["playa"],
+    "taboo_tokens": ["beach", "ocean", "sand"],
+    "difficulty": 2
+  }
+]
