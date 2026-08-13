@@ -1,0 +1,74 @@
+[
+  {
+    "id": "11111111-1111-1111-1111-111111111101",
+    "word": "agua",
+    "gloss_en": "water",
+    "pos": "noun",
+    "tags": ["drink", "basic"],
+    "difficulty": 0,
+    "example": "Quiero agua."
+  },
+  {
+    "id": "11111111-1111-1111-1111-111111111102",
+    "word": "pan",
+    "gloss_en": "bread",
+    "pos": "noun",
+    "tags": ["food", "basic"],
+    "difficulty": 0,
+    "example": "El pan está fresco."
+  },
+  {
+    "id": "11111111-1111-1111-1111-111111111103",
+    "word": "casa",
+    "gloss_en": "house",
+    "pos": "noun",
+    "tags": ["place", "basic"],
+    "difficulty": 0,
+    "example": "Mi casa es azul."
+  },
+  {
+    "id": "11111111-1111-1111-1111-111111111104",
+    "word": "amigo",
+    "gloss_en": "friend",
+    "pos": "noun",
+    "tags": ["people"],
+    "difficulty": 1,
+    "example": "Mi amigo vive cerca."
+  },
+  {
+    "id": "11111111-1111-1111-1111-111111111105",
+    "word": "café",
+    "gloss_en": "coffee",
+    "pos": "noun",
+    "tags": ["drink", "food"],
+    "difficulty": 1,
+    "example": "Quiero café, por favor."
+  },
+  {
+    "id": "11111111-1111-1111-1111-111111111106",
+    "word": "libro",
+    "gloss_en": "book",
+    "pos": "noun",
+    "tags": ["school"],
+    "difficulty": 1,
+    "example": "Leo un libro."
+  },
+  {
+    "id": "11111111-1111-1111-1111-111111111107",
+    "word": "playa",
+    "gloss_en": "beach",
+    "pos": "noun",
+    "tags": ["place", "travel"],
+    "difficulty": 2,
+    "example": "Vamos a la playa."
+  },
+  {
+    "id": "11111111-1111-1111-1111-111111111108",
+    "word": "estación",
+    "gloss_en": "station / season",
+    "pos": "noun",
+    "tags": ["travel"],
+    "difficulty": 2,
+    "example": "La estación está lejos."
+  }
+]

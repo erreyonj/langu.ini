@@ -1,0 +1,32 @@
+[
+  {
+    "id": "22222222-2222-2222-2222-222222222201",
+    "infinitive": "querer",
+    "gloss_en": "to want",
+    "irregular": true
+  },
+  {
+    "id": "22222222-2222-2222-2222-222222222202",
+    "infinitive": "tener",
+    "gloss_en": "to have",
+    "irregular": true
+  },
+  {
+    "id": "22222222-2222-2222-2222-222222222203",
+    "infinitive": "beber",
+    "gloss_en": "to drink",
+    "irregular": false
+  },
+  {
+    "id": "22222222-2222-2222-2222-222222222204",
+    "infinitive": "hablar",
+    "gloss_en": "to speak",
+    "irregular": false
+  },
+  {
+    "id": "22222222-2222-2222-2222-222222222205",
+    "infinitive": "comer",
+    "gloss_en": "to eat",
+    "irregular": false
+  }
+]
